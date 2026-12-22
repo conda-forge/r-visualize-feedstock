@@ -3,7 +3,7 @@
 
 package:
   name: r-visualize
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 41ae94b5c4584ace783b9a30500a4172da3ade05dc50ff617fedb53815f64d2f
 
 build:
-  number: 2
+  number: 3
   noarch: generic
 
   rpaths:
